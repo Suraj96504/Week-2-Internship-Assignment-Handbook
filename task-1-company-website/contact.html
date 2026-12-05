@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Northstar is a small digital studio helping businesses grow.">
+  <title>Contact | Northstar</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+
+<body>
+  <header class="header">
+    <div class="wrap nav"><a class="brand" href="index.html">northstar<span>.</span></a><button class="menu-toggle"
+        aria-label="Toggle navigation" aria-expanded="false" aria-controls="navigation">&#9776;</button>
+      <nav class="nav-links" id="navigation" aria-label="Main navigation"><a href="index.html">Home</a><a
+          href="about.html">About</a><a href="services.html">Services</a><a href="contact.html">Contact</a></nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap"><span class="eyebrow">Contact</span>
+        <h1>Let's talk about your idea.</h1>
+        <p class="lead">Share a few details below and tell us what you're hoping to make.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="wrap">
+        <div class="form-card">
+          <h2>Send a message</h2>
+          <p class="muted">All fields are required.</p>
+          <form id="contact-form">
+            <div class="field"><label for="contact-name">Name</label><input id="contact-name" name="name" required
+                maxlength="100"></div>
+            <div class="field"><label for="contact-email">Email</label><input id="contact-email" name="email"
+                type="email" required maxlength="254"></div>
+            <div class="field"><label for="contact-text">Message</label><textarea id="contact-text" name="message"
+                required maxlength="2000"></textarea></div><button class="primary" type="submit">Send message</button>
+            <p id="contact-message" class="message" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div><a class="brand" href="index.html">northstar<span>.</span></a>
+        <p>Web design and development for small businesses.</p>
+      </div>
+      <div>
+        <p>Explore</p><a href="about.html">About</a><a href="services.html">Services</a><a
+          href="contact.html">Contact</a>
+      </div>
+      <div>
+        <p>Find us online</p><a href="https://www.linkedin.com/" rel="noopener noreferrer">LinkedIn</a><a
+          href="https://www.instagram.com/" rel="noopener noreferrer">Instagram</a>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

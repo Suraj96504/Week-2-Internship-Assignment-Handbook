@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Authentication demo</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+
+<body>
+  <main>
+    <section class="section">
+      <div class="wrap">
+        <div id="auth" class="form-card"><span class="eyebrow">Authentication demo</span>
+          <h1 id="auth-title">Welcome back</h1>
+          <p class="muted">Sign in to open your dashboard.</p>
+          <form id="auth-form">
+            <div id="username-field" class="field hidden"><label for="username">Username</label><input id="username"
+                name="username" minlength="3" maxlength="30" pattern="[A-Za-z0-9_]+" autocomplete="username"></div>
+            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required
+                autocomplete="email"></div>
+            <div class="field"><label for="password">Password</label><input id="password" name="password"
+                type="password" required minlength="8" maxlength="128" autocomplete="current-password"></div><button
+              id="auth-submit" class="primary">Sign in</button>
+            <p id="auth-message" class="message" role="status"></p>
+          </form><button id="switch-mode" class="text-link auth-switch" type="button">Need an account? Register</button>
+        </div>
+        <div id="dashboard" class="form-card hidden"><span class="eyebrow">Protected dashboard</span>
+          <h1 id="welcome"></h1>
+          <p>You are signed in. This content is shown after the server verifies your session.</p><button id="logout"
+            class="primary">Sign out</button>
+          <p id="dashboard-message" class="message" role="status"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+
+</html>
